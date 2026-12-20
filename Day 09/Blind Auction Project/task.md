@@ -16,6 +16,7 @@ print("\n" * 20)
 ### Functionality
 - Each person writes their name and bid.
 - The program asks if there are others who need to bid. If so, then the computer clears the output (prints several blank lines) then loops back to asking name and bid.
+  - El programa pregunta si hay más personas que quieran pujar. Si es así, el ordenador borra la salida (imprime varias líneas en blanco) y vuelve a pedir el nombre y la puja.
 - Each person's name and bid are saved to a dictionary.
 - Once all participants have placed their bid, the program works out who has the highest bid and prints it.
 

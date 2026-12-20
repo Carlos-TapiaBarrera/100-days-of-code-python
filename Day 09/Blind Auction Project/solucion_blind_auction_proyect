@@ -1,0 +1,12 @@
+import art
+
+print(art.logo)
+
+name = print(input("What is your name: \n"))
+bid = print(input("Which bid price: \n"))
+
+puja = {
+    "name",
+    "bid"
+}
+
